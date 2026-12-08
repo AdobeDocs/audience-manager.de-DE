@@ -29,13 +29,13 @@ ht-degree: 0%
 Suchen Sie nach einem oder mehreren Signalen, basierend auf ihren jeweiligen Schlüssel-Wert-Paaren.
 Um nach mehr als einem Signal zu suchen, klicken Sie auf die Schaltfläche ![Hinzufügen](assets/icon_add.png). Geben Sie die Schlüssel-Wert-Paare ein, nach denen Sie suchen möchten, und nutzen Sie dann die folgenden Filter, um Ihre Ergebnisse einzugrenzen.
 
-* **Signalstatus**: Suche nach Signalen, die in Eigenschaften, nicht verwendeten Signalen oder beidem enthalten sind.
+* **Signalstatus**: nach Signalen suchen, die in Merkmalen, nicht verwendeten Signalen oder beidem enthalten sind.
 * **Datensätze anzeigen für**: Wählen Sie das Zeitintervall aus, in dem nach empfangenen Signalen gesucht werden soll.
-* **Mindestanzahl**: Zeigt nur Signale mit der angegebenen Mindestgesamtzahl im ausgewählten Intervall an.
+* **Mindestanzahl**: Zeigt im ausgewählten Intervall nur Signale mit der angegebenen Mindestgesamtanzahl an.
 
 >[!IMPORTANT]
 >
->Für ein optimiertes Benutzererlebnis basieren Suchergebnisse für Schlüssel-Wert-Paare auf Daten-Sampling. Unter [Datenstichproben- und Fehlerquoten](/help/using/reporting/report-sampling.md) finden Sie Einzelheiten dazu, wie [!DNL Audience Manager] die Datenstichprobenahme verwendet und warum beim Vergleich der Schlüssel-Wert-Suche mit allgemeinen Suchen leichte Ergebnisvariationen auftreten können.
+>Für ein optimiertes Benutzererlebnis basieren Suchergebnisse für Schlüssel-Wert-Paare auf Daten-Sampling. Unter [Datenstichproben- und Fehlerquoten](/help/using/reporting/report-sampling.md) finden Sie Details dazu, wie [!DNL Audience Manager] die Datenstichprobenahme verwendet und warum beim Vergleich der Schlüssel-Wert-Suche mit allgemeinen Suchen leichte Ergebnisvarianzen auftreten können.
 
 Bei der Suche nach Signalen mit mehreren Schlüssel-Wert-Paaren verknüpft [!DNL Audience Manager] die Paare mit dem logischen **AND**-Operator. Angenommen, Sie führen eine Suche mit den folgenden Schlüssel-Wert-Paaren durch:
 
@@ -49,7 +49,7 @@ Diese Suche gibt nur Ergebnisse zurück, die für alle drei Filter im selben Auf
 
 ## Aus der Signalsuche ausgeschlossene Signale {#excluded-signals}
 
-Schlüsselvariablen, die von Audience Manager verwendet werden und denen die Präfixe `d_` und `h_` vorangestellt sind, werden von [!UICONTROL Signals Search] nicht angezeigt. Siehe [Präfixanforderungen für Schlüsselvariablen](../../traits/trait-variable-prefixes.md) für Details.
+Die von Audience Manager verwendeten Schlüsselvariablen, denen die Präfixe `d_` und `h_` vorangestellt sind, werden nicht von [!UICONTROL Signals Search] angezeigt. Detaillierte Informationen finden Sie unter [Präfixanforderungen für Schlüsselvariablen](../../traits/trait-variable-prefixes.md).
 
 ## Groß-/Kleinschreibung und automatische Vervollständigung der Suche {#case-insensitivity}
 
@@ -57,15 +57,15 @@ Bei den Suchfeldern für Schlüssel und Wert wird zwischen Groß- und Kleinschre
 
 ![](assets/signal-search-suggestions.png)
 
-Nehmen wir an, [!DNL Audience Manager] hat die folgenden Signale erhalten:
+Angenommen, [!DNL Audience Manager] hat die folgenden Signale erhalten:
 
 * `productCategory == smartphone`
 * `newProduct == iPhone`
 * `PRODUCT == phone`
 * `product == PHONE`
 
-Wenn Sie `product` in das Suchfeld eingeben, erhalten Sie automatisch ausgefüllte Vorschläge für `productCategory` und `product`.
+Wenn Sie `product` im Feld für die Schlüsselsuche eingeben, erhalten Sie Vorschläge mit automatischer Vervollständigung für `productCategory` und `product`.
 
-Wenn Sie nach `product == PHONE` suchen, gibt [!UICONTROL Data Explorer] Ergebnisse nur für `product == PHONE` zurück.
+Wenn Sie nach `product == PHONE` suchen, gibt [!UICONTROL Data Explorer] auf ähnliche Weise Ergebnisse nur für `product == PHONE` zurück.
 
 Bei aufgestockten Eigenschaftsrealisierungen wird ebenfalls zwischen Groß- und Kleinschreibung unterschieden. Eine Eigenschaft, die das Signal mit dem Schlüssel-Wert-Paar `PRODUCT == SMARTPHONE` enthält, qualifiziert das Signal mit dem Schlüssel-Wert-Paar `product == smartphone` nicht.
